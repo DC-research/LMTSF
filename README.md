@@ -1,4 +1,4 @@
-The full dataset and code will be made available soon.
+This is the official repository for the paper: [L-MTSF: large-scale datasets for re-evaluating long-term multivariate time series forecasting](https://www.nature.com/articles/s44387-026-00146-7.pdf). The full dataset and code will be made available soon.
 
 For datasets split into multiple archive parts (`.zip.001`, `.zip.002`, etc.), ensure all parts are placed in the same directory and run the following command to extract them:
 
